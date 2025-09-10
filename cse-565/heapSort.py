@@ -55,4 +55,6 @@ def printArray(arr):
 arr = [9, 4, 3, 8, 10, 2, 5] 
 heapSort(arr)
 print("Sorted array is ")
-printArray(arr)
+print(arr)
+
+
